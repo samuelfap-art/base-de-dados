@@ -7,7 +7,7 @@ public class Interpretador{
         this.motor = motor;
     }
     
-    public void executar(String, comando){
+    public void executar(String comando){
         String cmd_limpo = comando.trim();
         
         if(cmd_limpo.isEmpty()) return;
